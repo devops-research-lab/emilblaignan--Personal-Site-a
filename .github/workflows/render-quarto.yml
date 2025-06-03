@@ -34,7 +34,7 @@ jobs:
         run: |
           Rscript -e "
           options(repos = c(CRAN = 'https://cran.rstudio.com/'));
-          install.packages(c('rmarkdown', 'jsonlite'), dependencies = TRUE, type = 'binary');
+          install.packages(c('rmarkdown', 'jsonlite'), dependencies = TRUE);
           cat('Packages installed successfully\n')
           "
           
