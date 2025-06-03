@@ -9,10 +9,11 @@ on:
 jobs:
   render-quarto:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
@@ -22,20 +23,25 @@ jobs:
         with:
           python-version: '3.10'
           
-      - name: Install R
+      - name: Setup R
         uses: r-lib/actions/setup-r@v2
         with:
-          r-version: '4.2.0'
-        
-      - name: Install R Dependencies
-        uses: r-lib/actions/setup-r-dependencies@v2
-        with:
-          packages: any::rmarkdown, any::jsonlite
-        
+          r-version: 'release'
+          use-public-rspm: true
+          
+      - name: Install R packages (direct method)
+        timeout-minutes: 10
+        run: |
+          Rscript -e "
+          options(repos = c(CRAN = 'https://cran.rstudio.com/'));
+          install.packages(c('rmarkdown', 'jsonlite'), dependencies = TRUE, type = 'binary');
+          cat('Packages installed successfully\n')
+          "
+          
       - name: Render Quarto Website
         run: |
           quarto render
-        
+          
       - name: Commit and push changes
         run: |
           git config --global user.name 'GitHub Actions'
