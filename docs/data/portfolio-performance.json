@@ -1,78 +1,78 @@
 {
-  "timestamp": "2025-06-03T02:23:22.964338Z",
-  "lastUpdated": "6/3/2025, 2:23:22 AM",
+  "timestamp": "2025-06-04T02:23:09.471217Z",
+  "lastUpdated": "6/4/2025, 2:23:09 AM",
   "startDate": "2025-01-01",
-  "currentDate": "2025-06-02",
+  "currentDate": "2025-06-03",
   "dailySnapshot": {
     "portfolio": {
-      "performance": 15.44,
+      "performance": 15.49,
       "stocks": [
         {
           "ticker": "PGR",
           "weight": 0.2703,
-          "price": 288.74,
-          "ytdChange": 22.34
+          "price": 287.25,
+          "ytdChange": 21.7
         },
         {
           "ticker": "IAU",
           "weight": 0.2394,
-          "price": 63.77,
-          "ytdChange": 27.06
+          "price": 63.23,
+          "ytdChange": 25.98
         },
         {
           "ticker": "JPM",
           "weight": 0.0368,
-          "price": 264.66,
-          "ytdChange": 11.53
+          "price": 266.27,
+          "ytdChange": 12.21
         },
         {
           "ticker": "CAT",
           "weight": 0.0293,
-          "price": 344.67,
-          "ytdChange": -3.38
+          "price": 349.4,
+          "ytdChange": -2.06
         },
         {
           "ticker": "NVDA",
           "weight": 0.1229,
-          "price": 137.38,
-          "ytdChange": -0.66
+          "price": 141.22,
+          "ytdChange": 2.11
         },
         {
           "ticker": "MSFT",
           "weight": 0.0554,
-          "price": 461.97,
-          "ytdChange": 10.79
+          "price": 462.97,
+          "ytdChange": 11.03
         },
         {
           "ticker": "COST",
           "weight": 0.0414,
-          "price": 1056.85,
-          "ytdChange": 16.44
+          "price": 1055.59,
+          "ytdChange": 16.3
         },
         {
           "ticker": "NOW",
           "weight": 0.0551,
-          "price": 1012.11,
-          "ytdChange": -4.01
+          "price": 1010.88,
+          "ytdChange": -4.12
         },
         {
           "ticker": "WMT",
           "weight": 0.1109,
-          "price": 99.77,
-          "ytdChange": 11.43
+          "price": 99.98,
+          "ytdChange": 11.66
         },
         {
           "ticker": "RDDT",
           "weight": 0.0385,
-          "price": 112.11,
-          "ytdChange": -32.43
+          "price": 110.86,
+          "ytdChange": -33.18
         }
       ]
     },
     "benchmark": {
       "ticker": "SPY",
-      "performance": 1.69,
-      "price": 592.71
+      "performance": 2.27,
+      "price": 596.09
     },
     "riskFree": {
       "name": "SOFR",
@@ -182,7 +182,8 @@
       "2025-05-28",
       "2025-05-29",
       "2025-05-30",
-      "2025-06-02"
+      "2025-06-02",
+      "2025-06-03"
     ],
     "portfolio": [
       1.18,
@@ -286,7 +287,8 @@
       12.4,
       13.17,
       13.88,
-      15.44
+      15.44,
+      15.49
     ],
     "benchmark": [
       1.25,
@@ -390,7 +392,8 @@
       0.83,
       1.23,
       1.12,
-      1.69
+      1.69,
+      2.27
     ],
     "sofr_rates_pct": [
       4.31,
@@ -493,6 +496,7 @@
       4.31,
       4.33,
       4.33,
+      4.35,
       4.35,
       4.35
     ]
